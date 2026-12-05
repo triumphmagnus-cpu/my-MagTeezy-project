@@ -1582,3 +1582,138 @@ body:has(.about-section) .hero-visual .visual-statement h1 {
     line-height: 1.08;
   }
 }
+
+/* About page: refined, consistent spacing and typography */
+body:has(.about-section) .about-hero {
+  gap: 12px;
+  padding-top: 30px;
+}
+
+body:has(.about-section) .about-hero .hero-copy p {
+  margin-top: 6px;
+  line-height: 1.7;
+}
+
+body:has(.about-section) .about-hero .hero-actions {
+  margin-top: 14px;
+  gap: 12px;
+}
+
+body:has(.about-section) .about-section {
+  padding: 46px 0 30px;
+}
+
+body:has(.about-section) .about-section .section-title {
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+body:has(.about-section) .about-section .section-title h2 {
+  max-width: 980px;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+body:has(.about-section) .about-section > p {
+  max-width: 980px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+body:has(.about-section) .founder-section {
+  margin-top: 12px;
+  padding: 34px 0 24px;
+}
+
+body:has(.about-section) .founder-section .founder-card {
+  gap: 32px;
+}
+
+body:has(.about-section) .founder-section .founder-copy {
+  gap: 12px;
+}
+
+body:has(.about-section) .founder-section .founder-copy h3 {
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+
+body:has(.about-section) .founder-section .founder-copy p {
+  line-height: 1.7;
+}
+
+body:has(.about-section) main > .about-grid {
+  gap: 18px;
+  margin: 12px 0 34px;
+}
+
+body:has(.about-section) .about-grid .section-card {
+  min-height: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+body:has(.about-section) .about-grid .section-card h3 {
+  line-height: 1.25;
+}
+
+body:has(.about-section) main > section:last-of-type {
+  padding: 42px 0 48px;
+}
+
+body:has(.about-section) main > section:last-of-type .section-title {
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+body:has(.about-section) .facts-grid {
+  gap: 18px;
+  margin-top: 18px;
+}
+
+body:has(.about-section) .fact-card {
+  padding: 24px;
+  border-radius: 22px;
+}
+
+body:has(.about-section) .fact-card h3 {
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+
+body:has(.about-section) .fact-card p {
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  body:has(.about-section) .about-section {
+    padding: 34px 0 22px;
+  }
+
+  body:has(.about-section) .founder-section {
+    padding: 24px 0 16px;
+  }
+
+  body:has(.about-section) .founder-section .founder-card {
+    gap: 20px;
+  }
+
+  body:has(.about-section) main > .about-grid {
+    grid-template-columns: 1fr;
+    margin-bottom: 22px;
+  }
+
+  body:has(.about-section) .about-grid .section-card,
+  body:has(.about-section) .fact-card {
+    padding: 20px;
+  }
+
+  body:has(.about-section) main > section:last-of-type {
+    padding: 30px 0 34px;
+  }
+}
+
