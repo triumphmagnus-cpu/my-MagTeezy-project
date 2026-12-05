@@ -1399,3 +1399,76 @@ body.light .button.secondary {
     padding: 24px;
   }
 }
+
+/* About page layout refinement */
+.founder-section {
+  display: block;
+  margin-top: 20px;
+}
+
+.founder-section .founder-card {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 44px;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  text-align: left;
+}
+
+.founder-section .founder-image {
+  width: 100%;
+  max-width: 380px;
+  flex: initial;
+  overflow: visible;
+  border-radius: 0;
+}
+
+.founder-section .founder-image img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.founder-section .founder-copy {
+  display: grid;
+  gap: 18px;
+  max-width: 640px;
+}
+
+.founder-section .founder-copy p {
+  line-height: 1.85;
+}
+
+.site-footer .footer-panel {
+  padding: 8px 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+@media (max-width: 760px) {
+  .founder-section .founder-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    text-align: left;
+  }
+
+  .founder-section .founder-image {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .site-footer {
+    gap: 16px;
+  }
+}
