@@ -1717,3 +1717,164 @@ body:has(.about-section) .fact-card p {
   }
 }
 
+/* Portfolio and testimonials pages: match the refined About page layout */
+.portfolio-hero,
+.testimonials-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  min-height: 0;
+  padding-top: 30px;
+}
+
+.portfolio-hero .hero-visual,
+.testimonials-hero .hero-visual {
+  width: 100%;
+  min-height: 0;
+  display: block;
+  overflow: visible;
+}
+
+.portfolio-hero .visual-panel,
+.portfolio-hero .visual-statement,
+.testimonials-hero .visual-panel,
+.testimonials-hero .visual-statement {
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  display: block;
+}
+
+.portfolio-hero .visual-statement h1,
+.testimonials-hero .visual-statement h1 {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(2.5rem, 5.2vw, 4.8rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+  text-align: left;
+}
+
+.portfolio-hero .hero-copy,
+.testimonials-hero .hero-copy {
+  width: 100%;
+  max-width: 900px;
+}
+
+.portfolio-hero .hero-copy p,
+.testimonials-hero .hero-copy p {
+  max-width: 900px;
+  margin: 6px 0 0;
+  line-height: 1.7;
+}
+
+.portfolio-hero .hero-actions,
+.testimonials-hero .hero-actions {
+  margin-top: 14px;
+  gap: 12px;
+}
+
+body:has(.portfolio-hero) .portfolio-section {
+  padding: 44px 0 48px;
+}
+
+body:has(.portfolio-hero) .portfolio-section .section-title {
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+body:has(.portfolio-hero) .portfolio-filter {
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+body:has(.portfolio-hero) .portfolio-grid {
+  gap: 18px;
+}
+
+body:has(.portfolio-hero) .portfolio-card {
+  gap: 12px;
+  padding: 22px;
+  border-radius: 22px;
+}
+
+body:has(.portfolio-hero) .portfolio-image {
+  height: 230px;
+  border-radius: 18px;
+}
+
+body:has(.portfolio-hero) .portfolio-copy {
+  display: grid;
+  gap: 8px;
+}
+
+body:has(.portfolio-hero) .portfolio-copy h3 {
+  line-height: 1.3;
+}
+
+body:has(.portfolio-hero) .portfolio-copy p {
+  line-height: 1.7;
+}
+
+body:has(.testimonials-hero) main > .section {
+  padding: 44px 0 48px;
+}
+
+body:has(.testimonials-hero) main > .section .section-title {
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+body:has(.testimonials-hero) .testimonial-slider {
+  margin-top: 16px;
+}
+
+body:has(.testimonials-hero) .testimonial-track {
+  gap: 18px;
+}
+
+body:has(.testimonials-hero) .testimonial-card {
+  min-height: 0;
+  padding: 24px;
+  gap: 12px;
+  border-radius: 22px;
+}
+
+body:has(.testimonials-hero) .testimonial-card p {
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .portfolio-hero,
+  .testimonials-hero {
+    padding-top: 24px;
+    gap: 10px;
+  }
+
+  .portfolio-hero .visual-statement h1,
+  .testimonials-hero .visual-statement h1 {
+    font-size: clamp(2.2rem, 9vw, 3.4rem);
+    line-height: 1.08;
+  }
+
+  body:has(.portfolio-hero) .portfolio-section,
+  body:has(.testimonials-hero) main > .section {
+    padding: 32px 0 36px;
+  }
+
+  body:has(.portfolio-hero) .portfolio-card,
+  body:has(.testimonials-hero) .testimonial-card {
+    padding: 20px;
+  }
+
+  body:has(.portfolio-hero) .portfolio-image {
+    height: 210px;
+  }
+}
+
